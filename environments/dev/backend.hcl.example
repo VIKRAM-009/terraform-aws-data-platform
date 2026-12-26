@@ -1,0 +1,7 @@
+# Copy to backend.hcl and fill in the bucket printed by the bootstrap step:
+#   terraform -chdir=bootstrap output -raw state_bucket
+bucket       = "weather-tfstate-123456789012-ap-south-1"
+key          = "dev/platform.tfstate"
+region       = "ap-south-1"
+encrypt      = true
+use_lockfile = true
